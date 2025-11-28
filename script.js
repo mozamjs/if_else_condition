@@ -472,3 +472,280 @@
 // } else {
 //     alert("Waiting for input...");
 // }
+
+
+
+
+
+//------------2nd_file_2nd_part--------------
+
+
+//   1. Age-Based Grade Check
+
+// let marks = 60;
+// if (marks >= 80 && marks === 100){
+//  console.log("Distinguish");
+// }
+// else if (marks >= 50 && marks < 80){
+//  console.log("pass");
+// }
+// else if (marks < 50){
+//     console.log("Fail");
+// }
+// else{
+//  console.log("invalid marks");
+// }
+
+// 2. Discount Eligibility Based on Age and Membership
+
+// let age = 35;
+// let IsPremium = true;
+
+// if (age >= 60 && IsPremium){
+//     console.log("Senior Premium Discount ");
+// }
+// else if (age >= 60 ){
+//     console.log("Senior Discount");
+// }
+// else if (IsPremium){
+//     console.log("Premium Discount");
+// }
+// else {
+//     console.log(" No discount");
+// }
+
+// 3. Login and Email Verification
+
+// let login = true;
+// let verify = false;
+// let user =  login ;
+
+// if (user = login &&  verify){
+//     console.log("Access Garanted");
+// }
+// else if (user = login && !verify){
+//     console.log("Plese verify you email");
+// }
+// else {
+//     console.log("Please login");
+// }
+
+// 4. Contest Eligibility
+
+// let age = 25;
+// let isbanned = false;
+// let country = "pakistan";
+// if (age >= 18 && age < 36 && (country === "pakistan" || country === "india")&& !isbanned)
+// {
+//     console.log("Enter a contest");
+// }
+// else{
+//     console.log("Not allowed !");  
+// }
+
+// 5. Subscription Access Check
+
+// let plan = "preimum";
+// let IsloggedIn = true;
+
+// if (IsloggedIn && plan === "preimum" ){
+//     console.log("Welcome premium user");
+// }
+// else if (IsloggedIn && plan === "free") {
+//     console.log("welcome free user");
+// }
+// else if (!IsloggedIn){
+//     console.log("Please log in to continue");   
+// }
+// else{
+//     console.log("Invelid subscription");
+// }
+
+// 6. Product Purchase Validation Check product conditions:
+
+// let price = 2000;
+// let stock = true;
+// let Ismember = true;
+
+// if (price > 1000 && stock && Ismember){
+//     console.log("In Stock and user is a member ");
+// }
+// else if (stock && !Ismember){
+//     console.log("Buy Now");
+// }
+// else if (stock === 0)
+// {
+//     console.log("Out of stock");
+// }
+// else {
+//     console.log("Invalid product");
+// }
+
+// 7. Work Hours Check based on hoursWorked and isWeekend:
+
+// let hours = 20;
+// let isWeekend = true ;
+
+// if (hours > 40 && !isWeekend){
+//     console.log("Overtime");
+// }
+// else if (hours > 0 && isWeekend ){
+//     console.log("Weekend Work");
+// }
+// else if (hours <= 40){
+//     console.log("Regular hours");
+// }
+// else {
+//     console.log("No work");
+// }
+
+// 8. Age and Gender Classification
+
+// let age = 20;
+// let gender = "male" ;
+// if (age >= 13 && gender === "male"){
+//     console.log("Teen Male");
+// }
+// else if (age >= 13 && gender === "Female"){
+//     console.log("Teen Female");
+// }
+// else if (age >= 20){
+//     console.log("adult");
+// }
+// else {
+//     console.log("Child");
+// }
+
+// 9. Weather Warning System Based on temperature and humidity:
+
+// let temp = 50;
+// let humidity = 30;
+
+// if (temp >= 40 && humidity >= 60)
+// {
+//     console.log("Heatwave alert");
+// }
+// if (temp >= 40 && humidity < 60)
+// {
+//     console.log("Hot and dry");
+// }
+// if (temp <= 20 )
+// {
+//     console.log("Cool weather");
+// }
+// else{
+//     console.log("Moderate");
+// }
+
+
+// 10. Score Grading System Given a score between 0–100:
+
+// let score = 50;
+
+// if (score >= 90 && score < 101){
+//     console.log("Exelent"); 
+// }
+// else if (score >= 70 && score < 90){
+//     console.log("Good"); 
+// }
+// else if (score >= 50 && score < 70){
+//     console.log("average"); 
+// }
+// else if (score >= 30 && score < 50){
+//     console.log("poor"); 
+// }
+// else if (score < 30 ){
+//     console.log("Fail"); 
+// }
+// else{
+//     console.log("Out of range");   
+// }
+
+// 11. Course Access Control To access a course:
+
+// let Isloggedin = true;
+// let enrolled = true;
+// let banned = true;
+
+// if (Isloggedin && enrolled && !banned){
+//     console.log("Access granted");
+// }
+
+// if (!Isloggedin && enrolled && !banned){
+//     console.log("Enroll in course first");
+// }
+
+// if (Isloggedin && enrolled && banned){
+//     console.log("User is banned !");
+// }
+// else {
+//     console.log("Please log in again");
+// }
+
+// 12. Driving Conditions
+
+// let license = true;
+// let speed = 100;
+
+// if (speed > 120){
+//     console.log("License Suspended ");
+// }
+// else if (speed > 100 && speed <= 120){
+//     console.log("Warning");
+// }
+// else if (speed <= 100 && license){
+//     console.log("Normal Driving");
+// }
+// else{
+//     console.log("Driving without License");
+// }
+
+// 13. Order Processing Status For an online order:
+
+// let pay = "complete";
+// let IsShipped = false;
+// if (pay = "complete" && IsShipped){
+//     console.log("Order on the way");
+// }
+
+// else if (pay = "complete" && !IsShipped){
+//     console.log("Preparing your order");
+// }
+
+// else if (pay = "panding" && IsShipped){
+//     console.log("Awaiting payment");
+// }
+// else {
+//     console.log("Payment Failed");
+// }
+
+// 14. Battery Status Checker Given battery level and charging state:
+
+// let level = 50 ;
+// if (level === 100){
+//     console.log("Fully charged");
+// }
+// else if (level < 100){
+//     console.log("I Charging...");
+// }
+// else if (level <= 20){
+//     console.log("Low Battery");
+// }
+// else  {
+//     console.log("Battery Ok");
+// }
+
+// 15. Browser and Device Compatibility Check Based on user's browser and device:
+
+// let browser = "chrome";
+// let device = "Mobile";
+
+// if (browser === "chrome" && device === "Desktop"){
+//     console.log("Full features enabled");
+// }
+// else if (browser === "chrome" && device === "Mobile"){
+//     console.log("Limited mobile features");
+// }
+// else {
+//     console.log("please switch to chrome");
+// }
